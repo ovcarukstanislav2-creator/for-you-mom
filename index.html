@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>5 конвертів для мами</title>
+  <style>
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+
+    body {
+      min-height: 100vh;
+      font-family: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+      background: linear-gradient(160deg, #fff5eb 0%, #fde8e1 50%, #f5e6f7 100%);
+      color: #3a2621;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      padding: 28px 14px 60px;
+      overflow-x: hidden;
+    }
+
+    h1 {
+      font-size: 1.9rem;
+      text-align: center;
+      margin-bottom: 6px;
+      color: #5c2d23;
+    }
+
+    .subtitle {
+      text-align: center;
+      color: #7d534a;
+      font-size: 1.02rem;
+      margin-bottom: 20px;
+      max-width: 480px;
+    }
+
+    .progress-bar {
+      width: 100%;
+      max-width: 420px;
+      height: 10px;
+      background: rgba(255,255,255,0.7);
+      border-radius: 99px;
+      overflow: hidden;
+      margin-bottom: 8px;
+      border: 1px solid rgba(180,110,95,0.2);
+    }
+
+    .progress-fill {
+      height: 100%;
+      width: 0%;
+      background: linear-gradient(90deg, #f2957d, #d95d67);
+      border-radius: 99px;
+      transition: width 0.4s ease;
+    }
+
+    .counter {
+      font-weight: 700;
+      font-size: 0.92rem;
+      color: #8a4a3f;
+      margin-bottom: 24px;
+    }
+
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(
